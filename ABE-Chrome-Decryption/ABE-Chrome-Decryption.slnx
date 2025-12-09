@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ABE-Chrome-Decryption/ABE-Chrome-Decryption.vcxproj" Id="e1ce9835-5c8f-46e9-8466-da9dc024656b" />
+</Solution>
